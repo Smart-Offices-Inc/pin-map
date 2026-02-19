@@ -106,7 +106,7 @@ Releases are also built automatically by the GitHub Actions workflow when a `v*.
 ## Tech stack
 
 | Layer | Technology |
-|---|---|
+| --- | --- |
 | Web framework | Next.js 15 (App Router) |
 | UI | React 19, Tailwind CSS, Lucide |
 | Maps | MapLibre GL 4, OpenFreeMap |

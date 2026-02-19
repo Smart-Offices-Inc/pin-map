@@ -8,6 +8,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); version
 ## [0.1.0] — 2026-02-19
 
 ### Added
+
 - Drag-and-drop JSON upload with live parse preview and row-level validation
 - Interactive MapLibre GL map with click-to-view pin detail panel
 - Basemap switcher (Streets, Bright, Light) powered by OpenFreeMap
