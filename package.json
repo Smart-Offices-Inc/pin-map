@@ -1,0 +1,106 @@
+{
+  "name": "pin-map",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "main": "dist-electron/main.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "electron:compile": "tsc --project electron/tsconfig.json",
+    "electron:start": "electron .",
+    "electron:dev:next": "ELECTRON_MODE=1 next dev",
+    "electron:dev:app": "wait-on http://localhost:3000 && npm run electron:compile && electron .",
+    "electron:dev": "concurrently -k -n next,electron \"npm:electron:dev:next\" \"npm:electron:dev:app\"",
+    "electron:build": "cross-env ELECTRON_MODE=1 next build && tsc --project electron/tsconfig.json",
+    "electron:dist": "npm run electron:build && electron-builder",
+    "electron:dist:mac": "npm run electron:build && electron-builder --mac",
+    "electron:dist:win": "npm run electron:build && electron-builder --win",
+    "electron:dist:linux": "npm run electron:build && electron-builder --linux"
+  },
+  "dependencies": {
+    "lucide-react": "^0.474.0",
+    "maplibre-gl": "~4.5.2",
+    "next": "^15.2.0",
+    "next-auth": "beta",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.18",
+    "concurrently": "^9.0.0",
+    "cross-env": "^7.0.3",
+    "electron": "^34.0.0",
+    "electron-builder": "^25.1.8",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "^15.2.0",
+    "postcss": "^8.4.35",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.0",
+    "wait-on": "^8.0.0"
+  },
+  "build": {
+    "appId": "com.nickcampbell.pinmap",
+    "productName": "PinMap",
+    "copyright": "Copyright © 2026",
+    "directories": {
+      "output": "dist-app"
+    },
+    "files": [
+      "dist-electron/**/*",
+      "package.json",
+      "!dist-electron/preload.js"
+    ],
+    "extraResources": [
+      {
+        "from": ".next/standalone/",
+        "to": "app/",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ],
+    "mac": {
+      "target": [
+        {
+          "target": "dmg"
+        },
+        {
+          "target": "zip"
+        }
+      ],
+      "category": "public.app-category.productivity"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "linux": {
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "category": "Utility"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}

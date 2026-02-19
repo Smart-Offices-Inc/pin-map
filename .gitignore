@@ -1,0 +1,50 @@
+# ── Dependencies ──────────────────────────────────────────────────────────────
+node_modules/
+
+# ── Build outputs ─────────────────────────────────────────────────────────────
+.next/
+dist-electron/
+dist-app/
+out/
+tsconfig.tsbuildinfo
+
+# ── Environment & secrets ─────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ── OS & editor artifacts ─────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.local
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# ── electron-builder cache ────────────────────────────────────────────────────
+/dist
+/dist-ssr
+
+# ── AI tooling (local-only configs) ──────────────────────────────────────────
+.mcp.json
+.coraline/
+.serena/
+
+# ── Misc ──────────────────────────────────────────────────────────────────────
+*.zip
+sample-data/
