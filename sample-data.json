@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Alice Johnson",
+    "businessName": "Summit Design Co.",
+    "address": "350 5th Ave, New York, NY 10118",
+    "lat": 40.7484,
+    "lng": -73.9857
+  },
+  {
+    "name": "Bob Martinez",
+    "businessName": "Pacific Tech Solutions",
+    "address": "600 Montgomery St, San Francisco, CA 94111",
+    "lat": 37.7952,
+    "lng": -122.4028
+  },
+  {
+    "name": "Carol Chen",
+    "businessName": "Lakefront Analytics",
+    "address": "233 S Wacker Dr, Chicago, IL 60606",
+    "lat": 41.8789,
+    "lng": -87.6359
+  },
+  {
+    "name": "David Okafor",
+    "businessName": "Peachtree Consulting",
+    "address": "265 Peachtree St NE, Atlanta, GA 30303",
+    "lat": 33.7612,
+    "lng": -84.3863
+  },
+  {
+    "name": "Elena Ruiz",
+    "businessName": "River City Media",
+    "address": "500 Congress Ave, Austin, TX 78701",
+    "lat": 30.2672,
+    "lng": -97.7431
+  },
+  {
+    "name": "Frank Nguyen",
+    "businessName": "Emerald Software",
+    "address": "400 Broad St, Seattle, WA 98109",
+    "lat": 47.6205,
+    "lng": -122.3493
+  },
+  {
+    "name": "Grace Patel",
+    "businessName": "Coral Health Systems",
+    "address": "1 SE 3rd Ave, Miami, FL 33131",
+    "lat": 25.7743,
+    "lng": -80.1892
+  },
+  {
+    "name": "Henry Kim",
+    "businessName": "Rocky Mountain Robotics",
+    "address": "1701 Wynkoop St, Denver, CO 80202",
+    "lat": 39.7536,
+    "lng": -105.0007
+  },
+  {
+    "name": "Irene Walsh",
+    "businessName": "Liberty Legal Group",
+    "address": "1500 Market St, Philadelphia, PA 19102",
+    "lat": 39.9519,
+    "lng": -75.1678
+  },
+  {
+    "name": "James Thompson",
+    "businessName": "Motor City Manufacturing",
+    "address": "1 Woodward Ave, Detroit, MI 48226",
+    "lat": 42.3293,
+    "lng": -83.0458
+  },
+  {
+    "name": "Karen Flores",
+    "businessName": "Aloha Ventures",
+    "address": "1000 Bishop St, Honolulu, HI 96813",
+    "lat": 21.3121,
+    "lng": -157.8610
+  },
+  {
+    "name": "Liam O'Brien",
+    "businessName": "Beacon Hill Capital",
+    "address": "100 Federal St, Boston, MA 02110",
+    "lat": 42.3554,
+    "lng": -71.0565
+  },
+  {
+    "name": "Maria Santos",
+    "businessName": "Desert Sun Energy",
+    "address": "2 N Central Ave, Phoenix, AZ 85004",
+    "lat": 33.4494,
+    "lng": -112.0740
+  },
+  {
+    "name": "Nathan Lee",
+    "businessName": "Rose City Creative",
+    "address": "1120 NW Couch St, Portland, OR 97209",
+    "lat": 45.5238,
+    "lng": -122.6839
+  },
+  {
+    "name": "Olivia Grant",
+    "businessName": "Music Row Studios",
+    "address": "1 Music Square E, Nashville, TN 37203",
+    "lat": 36.1537,
+    "lng": -86.7910
+  }
+]
